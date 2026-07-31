@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        padding: 100px 0;
+        font-family: 'Times New Roman', Times, serif;
+      
+    }
+    button{
+        padding: 10px 15px;
+        background-color: white;
+        outline: none;
+        border: 2px solid brown;
+        border-radius: 20px;
+        cursor: pointer;
+    }
+    button:hover{
+        transition: .5s;
+        color: white;
+        background-color: brown;
+    }
+</style>
+<body>
+    <h1>ITI_Summer_training_angular_course_2026</h1>
+    <div class="project-1">
+        <button>
+            Project 1
+        </button>
+    </div>
+
+    <script>
+        document.querySelector("button").addEventListener("click",()=>{
+            location.href = "./project1/index.html"
+        })
+    </script>
+</body>
+</html>

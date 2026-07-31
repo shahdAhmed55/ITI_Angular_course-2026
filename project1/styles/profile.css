@@ -1,0 +1,70 @@
+@import url("../globals.css");
+
+.page-1 {
+    position: relative;
+
+    .container {
+        display: flex;
+
+
+        .right {
+            background-color: var(--second-color);
+            /* position: fixed; */
+            height: 90vh;
+            align-content: center;
+            padding: 0 20px;
+            width: 25%;
+
+
+            h4,
+            h5 {
+                font-size: 15px;
+
+                span {
+                    color: var(--main-color);
+                }
+            }
+        }
+
+        .left {
+            overflow-y: scroll;
+            border: 2px solid var(--main-color);
+            flex: 1;
+
+            form {
+                padding: 0 20px;
+
+                input,
+                fieldset {
+                    background-color: white;
+                    border: 2px solid var(--main-color);
+                    border-radius: 20px;
+                    padding: 8px 15px;
+                    margin-bottom: 15px;
+
+                }
+
+                .dil-num-field {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width:992px) {
+    .page-1 {
+        .container {
+            flex-wrap: wrap;
+            .left , .right{
+                height: 100%;
+                width: 100%;
+                margin-bottom: 20px;
+            }
+        }
+    }
+
+
+}

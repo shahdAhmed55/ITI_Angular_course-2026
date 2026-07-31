@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="./globals.css"> -->
+    <link rel="stylesheet" href="./styles/menu.css">
+</head>
+
+<body>
+    <nav>
+        <div class="container">
+            <span class="logo">MenuFlow</span>
+            <ul>
+                <li><a href="./index.html">الرئيسية</a></li>
+                <li><a href="./menu.html">انشاء المينو</a></li>
+                
+            </ul>
+            <a href="./signIn.html">
+                <button class="btn">أنشاء حساب</button>
+            </a>
+        </div>
+    </nav>
+    <div class="page-1 pd-top">
+        <div class="container">
+            <div class="preview">
+                <div class="print">
+                    <h4>عرض المينو</h4>
+                    <button class="printbtn btn">طباعة</button>
+                </div>
+                <hr>
+                <img src="./imgs/menu.jpg" alt="">
+            </div>
+            <div class="editing">
+                <h4>فورم ادخال بيانات الاصناف</h4>
+                <form action="">
+                    <fieldset>
+                        <legend>التصنيف الاساسي</legend>
+                        <label for="numOfCategories">ادخل عدد التصنيفات الاساسية</label>
+                        <input type="number" id="numOfCategories" placeholder="2">
+                        <br>
+                        <div class="bigLabel">
+                            <h4>ادخل اسماء التصنيفات</h4>
+                            <span>+</span>
+                        </div>
+                        <label for="nameOfCategories">ادخل التصنيف</label>
+                        <input type="text" placeholder="المشروبات" id="nameOfCategories">
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>الاطباق</legend>
+                        <div class="bigLabel">
+                            <h4>ادخل اسماء الاطباق | المشروبات</h4>
+                            <span>+</span>
+                        </div>
+                        <label for="nameOfCategories">ادخل الاسم</label>
+                        <input type="text" placeholder="كريب زينجر حار" id="nameOfCategories">
+                    </fieldset>
+                </form>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="container">
+            <h4>&copy; Shahd Ahmed</h4>
+            <div class="links">
+                <a href="https://www.linkedin.com/in/shahd-ahmed-abdelwahab-507110288/">
+                    <img src="./imgs/linkedin.png" alt="">
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=100080463199030">
+                    <img src="./imgs/communication.png" alt="">
+                </a>
+                <a href="https://shahdahmed55.github.io/Portfolio/">
+                    <img src="./imgs/web.png" alt="">
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
